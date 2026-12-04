@@ -1,0 +1,137 @@
+[
+  {
+    "id": "q01_ad620x_cal",
+    "category": "exact_identifier",
+    "query": "What is the calibration interval for model AD620-X?",
+    "relevant_ids": ["doc_ad620x_table"],
+    "expected_answer": "Every 6 months (zero-offset trim & gain linearity check per IEC 60601-1 Annex B).",
+    "talk_slide": "Slides 2–3 (Opening Hook)",
+    "failure_mode": "Dense embeddings blur AD620-X with AD620, AD622, and generic 12-month calibration prose."
+  },
+  {
+    "id": "q02_ts999",
+    "category": "exact_identifier",
+    "query": "What does error TS-999 mean?",
+    "relevant_ids": ["doc_err_ts999"],
+    "expected_answer": "Primary Power-Stage Thermal Lockout (>92°C IGBT heatsink for >3s); cool below 45°C and toggle SW-4.",
+    "talk_slide": "Slide 8 & Slide 11 (Query A)",
+    "failure_mode": "Rare exact error code token favors BM25; dense search clusters generic troubleshooting guides."
+  },
+  {
+    "id": "q03_e402",
+    "category": "exact_identifier",
+    "query": "What triggers alarm code E-402 and how do I clear it?",
+    "relevant_ids": ["doc_err_e402"],
+    "expected_answer": "Downstream occlusion pressure >12 psi; inspect IV tubing for kinks and check roller clamp.",
+    "talk_slide": "Exact Identifier Benchmark",
+    "failure_mode": "Exact alarm identifier distinguishes E-402 from sibling alarm E-405."
+  },
+  {
+    "id": "q04_iec60601",
+    "category": "exact_identifier",
+    "query": "What is the IEC 60601-1 Clause 8.7 earth leakage current limit in normal condition?",
+    "relevant_ids": ["doc_iec_60601_leakage"],
+    "expected_answer": "5 mA in Normal Condition (NC) and 10 mA in Single Fault Condition (SFC).",
+    "talk_slide": "Exact Standard Identifier",
+    "failure_mode": "Standard number + clause identifier requires lexical precision."
+  },
+  {
+    "id": "q05_thermal_paraphrase",
+    "category": "semantic_paraphrase",
+    "query": "What procedure should I follow when the device won't start after overheating?",
+    "relevant_ids": ["doc_thermal_boot_recovery"],
+    "expected_answer": "Check exhaust louvers, allow 20 min passive cooling, inspect fuse F-204, hold STANDBY 5s for cold-boot.",
+    "talk_slide": "Slide 9 & Slide 11 (Query B)",
+    "failure_mode": "Manual says 'boot inhibition' and 'elevated-temperature excursion' instead of 'won't start' / 'overheating'."
+  },
+  {
+    "id": "q06_wavy_ecg",
+    "category": "semantic_paraphrase",
+    "query": "Why is the heart monitor waveform slowly drifting up and down?",
+    "relevant_ids": ["doc_ecg_baseline_wander"],
+    "expected_answer": "Low-frequency baseline wander (<0.5 Hz) from dry electrode gel, high skin impedance (>5 kΩ), or respiration.",
+    "talk_slide": "Semantic Paraphrase Benchmark",
+    "failure_mode": "Colloquial phrasing ('heart monitor waveform slowly drifting') vs 'ECG baseline wander'."
+  },
+  {
+    "id": "q07_cold_fingers_spo2",
+    "category": "semantic_paraphrase",
+    "query": "Why does the oxygen saturation sensor drop out on patients with cold hands?",
+    "relevant_ids": ["doc_spo2_perfusion"],
+    "expected_answer": "Low perfusion / vasoconstriction attenuates PPG signal; switch to forehead reflectance probe or ear clip.",
+    "talk_slide": "Semantic Paraphrase Benchmark",
+    "failure_mode": "Paraphrase ('cold hands', 'oxygen saturation') vs 'peripheral vasoconstriction', 'SpO2', 'photoplethysmography'."
+  },
+  {
+    "id": "q08_dead_battery",
+    "category": "semantic_paraphrase",
+    "query": "When should we retire rechargeable packs that no longer hold a full charge?",
+    "relevant_ids": ["doc_battery_degradation"],
+    "expected_answer": "Decommission when runtime capacity drops below 80% rated capacity or after 500 full cycles.",
+    "talk_slide": "Semantic Paraphrase Benchmark",
+    "failure_mode": "Conceptual phrasing ('retire packs', 'no longer hold a full charge') vs 'decommissioned', '80% rated runtime'."
+  },
+  {
+    "id": "q09_vx400_mixed",
+    "category": "mixed",
+    "query": "What is the maintenance interval for model VX-400 and what verification steps are required?",
+    "relevant_ids": ["doc_vx400_maint_proc"],
+    "expected_answer": "Every 90 days: inspect silicone manifold seals, zero ultrasonic flow sensor, run 1500V dielectric test, log checksum.",
+    "talk_slide": "Slide 11 (Query C — Mixed)",
+    "failure_mode": "Requires both exact model token (VX-400) and semantic match to verification procedure (vs VX-400 hardware specs or VX-300 maintenance)."
+  },
+  {
+    "id": "q10_ad620x_gain",
+    "category": "mixed",
+    "query": "How do I calculate the external resistor value to set the amplification factor on model AD620-X?",
+    "relevant_ids": ["doc_ad620x_pinout"],
+    "expected_answer": "Gain G = (49.4 kΩ / R_G) + 1 using a 0.1% metal-film resistor across pins 1 and 8.",
+    "talk_slide": "Mixed Technical Query",
+    "failure_mode": "Combines exact model ID AD620-X with paraphrased concept ('amplification factor' -> 'Gain')."
+  },
+  {
+    "id": "q11_orphan_acme",
+    "category": "orphaned_chunk",
+    "query": "How much did ACME Corp's revenue grow in Q2 2023?",
+    "relevant_ids": ["doc_orphan_acme_rev"],
+    "expected_answer": "ACME Corp's revenue grew 3% over the previous quarter in Q2 2023.",
+    "talk_slide": "Slides 12–13 (Contextual Retrieval)",
+    "failure_mode": "Raw chunk only says 'The company grew 3% over the previous quarter' — missing 'ACME Corp', 'revenue', and 'Q2 2023'."
+  },
+  {
+    "id": "q12_orphan_cardiopulse",
+    "category": "orphaned_chunk",
+    "query": "What did Field Safety Advisory FSA-2024-11 change for the CardioPulse M8 oxygen sensor?",
+    "relevant_ids": ["doc_orphan_cardiopulse"],
+    "expected_answer": "Shortened the calibration interval from 12 months to 6 months due to sensor drift exceeding ±0.15%.",
+    "talk_slide": "Contextual Retrieval Benchmark",
+    "failure_mode": "Raw chunk never mentions 'FSA-2024-11', 'CardioPulse M8', or 'oxygen sensor'."
+  },
+  {
+    "id": "q13_orphan_ventcare",
+    "category": "orphaned_chunk",
+    "query": "When do I need to replace the pneumatic desiccant cartridge on the VentCare V500 ventilator?",
+    "relevant_ids": ["doc_orphan_ventcare"],
+    "expected_answer": "Immediately whenever the sight-glass indicator shifts from amber to magenta.",
+    "talk_slide": "Contextual Retrieval Benchmark",
+    "failure_mode": "Raw chunk omits 'VentCare V500', 'ventilator', and 'pneumatic'."
+  },
+  {
+    "id": "q14_orphan_defibguard",
+    "category": "orphaned_chunk",
+    "query": "What is the maximum patient leakage current for DefibGuard Pro Type CF applied parts?",
+    "relevant_ids": ["doc_orphan_defibguard"],
+    "expected_answer": "10 µA in normal condition and 50 µA under single-fault condition.",
+    "talk_slide": "Contextual Retrieval Benchmark",
+    "failure_mode": "Raw chunk omits 'DefibGuard Pro' and 'Type CF' — gets confused with generic IEC 60601-1 earth leakage limits."
+  },
+  {
+    "id": "q15_mri_ct_2024_multihop",
+    "category": "multi_hop",
+    "query": "Compare the maintenance requirements for MRI systems and CT scanners, and tell me which requirements changed after 2024.",
+    "relevant_ids": ["doc_mri_maint_2023", "doc_mri_maint_2025", "doc_ct_maint_2023", "doc_ct_maint_2025"],
+    "expected_answer": "MRI (post-2024): cryogen check monthly -> bi-weekly + quarterly phantom B0 QA. CT (post-2024): weekly manual warm-up -> daily automated air cal, slip-ring brush 6m -> 3m, added semi-annual DLP audit.",
+    "talk_slide": "Slide 16 (Query Decomposition & Adaptive Retrieval)",
+    "failure_mode": "Single-shot search averages MRI, CT, and dates together, missing half of the comparison or pre/post-2024 pairs."
+  }
+]

@@ -1,0 +1,6 @@
+# Optional ML dependencies for `--backend st` (Hugging Face neural embeddings + CrossEncoder).
+# Note: `python demo.py` and `python benchmark.py` run out-of-the-box with Python 3.10+
+# and ZERO third-party dependencies using `--backend local` (default).
+
+sentence-transformers>=3.0.0
+numpy>=1.26.0

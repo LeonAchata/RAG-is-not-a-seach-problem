@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Evolution of Modern RAG Retrieval: Vector to Adaptive and Evaluation">
+  <defs>
+    <linearGradient id="evoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f1218"/>
+      <stop offset="100%" stop-color="#141a24"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f5b83d"/>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#56606e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#evoBg)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="38" fill="#f5b83d" font-family="ui-monospace, 'JetBrains Mono', Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="2.5">THE EVOLUTION OF RETRIEVAL FOR LLM APPLICATIONS</text>
+  <text x="1164" y="38" text-anchor="end" fill="#7d8693" font-family="ui-monospace, Menlo, monospace" font-size="12">SIMILARITY ≠ RELEVANCE ≠ USEFULNESS</text>
+
+  <!-- 7 Stage Cards -->
+  <!-- Card width=142, gap=22, start x=36: total = 7*142 + 6*22 = 994 + 132 = 1126 -> right edge 1162 -->
+  <g transform="translate(36, 62)">
+    <!-- 01 Vector -->
+    <rect x="0" y="0" width="142" height="114" rx="10" fill="#171d28" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="14" y="24" fill="#7d8693" font-family="ui-monospace, monospace" font-size="11" font-weight="600">01 · GEN 1</text>
+    <text x="14" y="50" fill="#ece8df" font-family="'Space Grotesk', system-ui, sans-serif" font-size="17" font-weight="700">Vector</text>
+    <text x="14" y="72" fill="#a3acb8" font-family="system-ui, sans-serif" font-size="12">Dense similarity</text>
+    <text x="14" y="92" fill="#f87171" font-family="ui-monospace, monospace" font-size="10.5">Blurs exact IDs</text>
+
+    <line x1="142" y1="57" x2="161" y2="57" stroke="#56606e" stroke-width="1.8" marker-end="url(#arrowMuted)"/>
+
+    <!-- 02 Hybrid -->
+    <rect x="164" y="0" width="142" height="114" rx="10" fill="#171d28" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="178" y="24" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">02 · GEN 2</text>
+    <text x="178" y="50" fill="#ece8df" font-family="'Space Grotesk', system-ui, sans-serif" font-size="17" font-weight="700">Hybrid</text>
+    <text x="178" y="72" fill="#a3acb8" font-family="system-ui, sans-serif" font-size="12">BM25 + Dense</text>
+    <text x="178" y="92" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10.5">RRF fusion</text>
+
+    <line x1="306" y1="57" x2="325" y2="57" stroke="#56606e" stroke-width="1.8" marker-end="url(#arrowMuted)"/>
+
+    <!-- 03 Contextual -->
+    <rect x="328" y="0" width="142" height="114" rx="10" fill="#171d28" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="342" y="24" fill="#a3acb8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">03 · GEN 3</text>
+    <text x="342" y="50" fill="#ece8df" font-family="'Space Grotesk', system-ui, sans-serif" font-size="17" font-weight="700">Contextual</text>
+    <text x="342" y="72" fill="#a3acb8" font-family="system-ui, sans-serif" font-size="12">Chunk + doc info</text>
+    <text x="342" y="92" fill="#ece8df" font-family="ui-monospace, monospace" font-size="10.5">Fixes orphans</text>
+
+    <line x1="470" y1="57" x2="489" y2="57" stroke="#56606e" stroke-width="1.8" marker-end="url(#arrowMuted)"/>
+
+    <!-- 04 Rerank -->
+    <rect x="492" y="0" width="142" height="114" rx="10" fill="#171d28" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="506" y="24" fill="#a3acb8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">04 · FUNNEL</text>
+    <text x="506" y="50" fill="#ece8df" font-family="'Space Grotesk', system-ui, sans-serif" font-size="17" font-weight="700">Rerank</text>
+    <text x="506" y="72" fill="#a3acb8" font-family="system-ui, sans-serif" font-size="12">Cross-encoder</text>
+    <text x="506" y="92" fill="#ece8df" font-family="ui-monospace, monospace" font-size="10.5">High precision</text>
+
+    <line x1="634" y1="57" x2="653" y2="57" stroke="#56606e" stroke-width="1.8" marker-end="url(#arrowMuted)"/>
+
+    <!-- 05 Query-Aware -->
+    <rect x="656" y="0" width="142" height="114" rx="10" fill="#171d28" stroke="#c084fc" stroke-opacity="0.4"/>
+    <text x="670" y="24" fill="#c084fc" font-family="ui-monospace, monospace" font-size="11" font-weight="600">05 · PLAN</text>
+    <text x="670" y="50" fill="#ece8df" font-family="'Space Grotesk', system-ui, sans-serif" font-size="17" font-weight="700">Query-Aware</text>
+    <text x="670" y="72" fill="#a3acb8" font-family="system-ui, sans-serif" font-size="12">Decompose + filter</text>
+    <text x="670" y="92" fill="#c084fc" font-family="ui-monospace, monospace" font-size="10.5">Multi-hop tasks</text>
+
+    <line x1="798" y1="57" x2="817" y2="57" stroke="#56606e" stroke-width="1.8" marker-end="url(#arrowMuted)"/>
+
+    <!-- 06 Adaptive -->
+    <rect x="820" y="0" width="142" height="114" rx="10" fill="#171d28" stroke="#f5b83d" stroke-opacity="0.45"/>
+    <text x="834" y="24" fill="#f5b83d" font-family="ui-monospace, monospace" font-size="11" font-weight="600">06 · GEN 4</text>
+    <text x="834" y="50" fill="#ece8df" font-family="'Space Grotesk', system-ui, sans-serif" font-size="17" font-weight="700">Adaptive</text>
+    <text x="834" y="72" fill="#a3acb8" font-family="system-ui, sans-serif" font-size="12">Route per query</text>
+    <text x="834" y="92" fill="#f5b83d" font-family="ui-monospace, monospace" font-size="10.5">Tools &amp; agents</text>
+
+    <line x1="962" y1="57" x2="981" y2="57" stroke="#f5b83d" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- 07 Eval -->
+    <rect x="984" y="0" width="142" height="114" rx="10" fill="#122720" stroke="#34d399" stroke-opacity="0.75" stroke-width="1.6"/>
+    <text x="998" y="24" fill="#34d399" font-family="ui-monospace, monospace" font-size="11" font-weight="700">07 · ALWAYS</text>
+    <text x="998" y="50" fill="#ece8df" font-family="'Space Grotesk', system-ui, sans-serif" font-size="17" font-weight="700">Evaluate</text>
+    <text x="998" y="72" fill="#a3acb8" font-family="system-ui, sans-serif" font-size="12">3-layer metrics</text>
+    <text x="998" y="92" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">Prove every win</text>
+  </g>
+
+  <!-- Feedback Loop Bar -->
+  <path d="M 1091 176 L 1091 214 L 107 214 L 107 180" fill="none" stroke="#f5b83d" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+  <rect x="372" y="200" width="456" height="28" rx="14" fill="#161c27" stroke="#f5b83d" stroke-opacity="0.45"/>
+  <text x="600" y="218" text-anchor="middle" fill="#f5b83d" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">EVERY COMPONENT IS A HYPOTHESIS · MEASURE BEFORE KEEPING</text>
+</svg>
