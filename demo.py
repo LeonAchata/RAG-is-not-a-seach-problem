@@ -45,14 +45,14 @@ def find_rank(results, target_id: str) -> int | None:
 
 def act_1_opening_hook(pipelines: dict) -> None:
     header(
-        "ACT 1 — THE OPENING HOOK (Slides 2–3): 'The answer was never retrieved'",
+        "ACT 1: THE OPENING HOOK (Slides 2-3) | 'The answer was never retrieved'",
         "Query: What is the calibration interval for model AD620-X?  |  Ground truth: Every 6 months (doc_ad620x_table)",
     )
     query = "What is the calibration interval for model AD620-X?"
     target = "doc_ad620x_table"
 
     dense_all = pipelines["A"].search(query, top_k=40)
-    print(f"\n{CYAN}[Pipeline A — Dense Only] Top-4 chunks sent to the LLM:{RESET}")
+    print(f"\n{CYAN}[Pipeline A · Dense Only] Top-4 chunks sent to the LLM:{RESET}")
     for item in dense_all[:4]:
         tag = f"{GREEN}MATCH{RESET}" if item.chunk.id == target else f"{RED}DISTRACTOR{RESET}"
         print(f"  #{item.rank} (score={item.score:.3f}) [{tag}] {item.chunk.title}")
@@ -62,7 +62,7 @@ def act_1_opening_hook(pipelines: dict) -> None:
     print(f"\n  -> Ground truth ({target}) landed at {RED}Rank #{actual_rank}{RESET} under Dense-only retrieval!")
 
     hybrid_top = pipelines["C"].search(query, top_k=5)
-    print(f"\n{CYAN}[Pipeline C — Hybrid (BM25 + Dense + RRF)] Top-3 chunks:{RESET}")
+    print(f"\n{CYAN}[Pipeline C · Hybrid (BM25 + Dense + RRF)] Top-3 chunks:{RESET}")
     for item in hybrid_top[:3]:
         tag = f"{GREEN}MATCH{RESET}" if item.chunk.id == target else f"{DIM}other{RESET}"
         ranks = item.trace.get("source_ranks", {})
@@ -71,13 +71,13 @@ def act_1_opening_hook(pipelines: dict) -> None:
 
 def act_2_three_retrievers(pipelines: dict) -> None:
     header(
-        "ACT 2 — SAME CORPUS, THREE RETRIEVERS (Slide 11)",
+        "ACT 2: SAME CORPUS, THREE RETRIEVERS (Slide 11)",
         "Comparing BM25 vs Dense vs Hybrid+Rerank on Exact ID, Paraphrase, and Mixed queries (Found = Top-3).",
     )
     cases = [
-        ("A — Exact ID", "What does error TS-999 mean?", "doc_err_ts999"),
-        ("B — Paraphrase", "What procedure should I follow when the device won't start after overheating?", "doc_thermal_boot_recovery"),
-        ("C — Mixed", "What is the maintenance interval for model VX-400 and what verification steps are required?", "doc_vx400_maint_proc"),
+        ("A · Exact ID", "What does error TS-999 mean?", "doc_err_ts999"),
+        ("B · Paraphrase", "What procedure should I follow when the device won't start after overheating?", "doc_thermal_boot_recovery"),
+        ("C · Mixed", "What is the maintenance interval for model VX-400 and what verification steps are required?", "doc_vx400_maint_proc"),
     ]
 
     print(f"\n  {'Query Class':<16} {'BM25 (B)':<16} {'Dense (A)':<16} {'Hybrid+Rerank (D)':<18}")
@@ -99,7 +99,7 @@ def act_2_three_retrievers(pipelines: dict) -> None:
 
 def act_3_contextual_retrieval(pipelines: dict) -> None:
     header(
-        "ACT 3 — THE ORPHANED CHUNK (Slides 12–13): Contextual Retrieval",
+        "ACT 3: THE ORPHANED CHUNK (Slides 12-13) | Contextual Retrieval",
         "When chunking strips the entity, metric, or document title, raw retrievers go blind.",
     )
     cases = [
@@ -118,7 +118,7 @@ def act_3_contextual_retrieval(pipelines: dict) -> None:
 
 def act_4_adaptive_decomposition(chunks, backend: str) -> None:
     header(
-        "ACT 4 — QUERY DECOMPOSITION & ADAPTIVE RETRIEVAL (Slides 16–17)",
+        "ACT 4: ADAPTIVE RETRIEVAL & QUERY PLANNING (Slide 16)",
         "One multi-part temporal question becomes 4 targeted retrieval tasks with metadata filters.",
     )
     query = "Compare the maintenance requirements for MRI systems and CT scanners, and tell me which requirements changed after 2024."

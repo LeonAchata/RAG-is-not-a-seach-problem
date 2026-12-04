@@ -1,6 +1,6 @@
-# Slides — RAG Is Not a Search Problem
+# Slides: RAG Is Not a Search Problem
 
-The full 25-slide interactive deck from **LLMday Montevideo Q4 2026** is included as a self-contained HTML presentation:
+The full 24-slide interactive deck from **LLMday Montevideo Q4 2026** is included as a self-contained HTML presentation:
 
 - [`RAG-Is-Not-a-Search-Problem.html`](./RAG-Is-Not-a-Search-Problem.html)
 

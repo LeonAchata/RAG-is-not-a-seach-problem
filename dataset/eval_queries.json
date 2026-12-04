@@ -77,7 +77,7 @@
     "query": "What is the maintenance interval for model VX-400 and what verification steps are required?",
     "relevant_ids": ["doc_vx400_maint_proc"],
     "expected_answer": "Every 90 days: inspect silicone manifold seals, zero ultrasonic flow sensor, run 1500V dielectric test, log checksum.",
-    "talk_slide": "Slide 11 (Query C — Mixed)",
+    "talk_slide": "Slide 11 (Query C: Mixed)",
     "failure_mode": "Requires both exact model token (VX-400) and semantic match to verification procedure (vs VX-400 hardware specs or VX-300 maintenance)."
   },
   {
@@ -96,7 +96,7 @@
     "relevant_ids": ["doc_orphan_acme_rev"],
     "expected_answer": "ACME Corp's revenue grew 3% over the previous quarter in Q2 2023.",
     "talk_slide": "Slides 12–13 (Contextual Retrieval)",
-    "failure_mode": "Raw chunk only says 'The company grew 3% over the previous quarter' — missing 'ACME Corp', 'revenue', and 'Q2 2023'."
+    "failure_mode": "Raw chunk only says 'The company grew 3% over the previous quarter', missing 'ACME Corp', 'revenue', and 'Q2 2023'."
   },
   {
     "id": "q12_orphan_cardiopulse",
@@ -123,7 +123,7 @@
     "relevant_ids": ["doc_orphan_defibguard"],
     "expected_answer": "10 µA in normal condition and 50 µA under single-fault condition.",
     "talk_slide": "Contextual Retrieval Benchmark",
-    "failure_mode": "Raw chunk omits 'DefibGuard Pro' and 'Type CF' — gets confused with generic IEC 60601-1 earth leakage limits."
+    "failure_mode": "Raw chunk omits 'DefibGuard Pro' and 'Type CF' and gets confused with generic IEC 60601-1 earth leakage limits."
   },
   {
     "id": "q15_mri_ct_2024_multihop",
@@ -131,7 +131,7 @@
     "query": "Compare the maintenance requirements for MRI systems and CT scanners, and tell me which requirements changed after 2024.",
     "relevant_ids": ["doc_mri_maint_2023", "doc_mri_maint_2025", "doc_ct_maint_2023", "doc_ct_maint_2025"],
     "expected_answer": "MRI (post-2024): cryogen check monthly -> bi-weekly + quarterly phantom B0 QA. CT (post-2024): weekly manual warm-up -> daily automated air cal, slip-ring brush 6m -> 3m, added semi-annual DLP audit.",
-    "talk_slide": "Slide 16 (Query Decomposition & Adaptive Retrieval)",
+    "talk_slide": "Slide 16 (Adaptive Retrieval)",
     "failure_mode": "Single-shot search averages MRI, CT, and dates together, missing half of the comparison or pre/post-2024 pairs."
   }
 ]

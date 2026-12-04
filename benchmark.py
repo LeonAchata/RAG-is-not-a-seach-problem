@@ -88,7 +88,7 @@ def run_benchmark(backend: str = "local", markdown: bool = False) -> None:
         print("| :--- | :---: | :---: | :---: | :---: | :---: | :---: |")
         for row in summary_rows:
             print(
-                f"| **{row['code']} — {row['name']}** | {row['recall3']:.1f}% | {row['recall5']:.1f}% "
+                f"| **{row['code']} · {row['name']}** | {row['recall3']:.1f}% | {row['recall5']:.1f}% "
                 f"| {row['mrr']:.3f} | {row['ndcg5']:.3f} | {row['p50_ms']:.2f} ms | {row['cost']} |"
             )
 
@@ -99,15 +99,15 @@ def run_benchmark(backend: str = "local", markdown: bool = False) -> None:
         print(sep)
         for row in summary_rows:
             vals = " | ".join(f"{category_scores[row['code']].get(cat, 0.0):.0f}%" for cat, _ in CATEGORIES)
-            print(f"| **{row['code']} — {row['name']}** | {vals} |")
+            print(f"| **{row['code']} · {row['name']}** | {vals} |")
         return
 
-    print(f"\nRAG Is Not a Search Problem — 6-Pipeline Evaluation Benchmark")
+    print(f"\nRAG Is Not a Search Problem: 6-Pipeline Evaluation Benchmark")
     print(f"Corpus: {len(chunks)} chunks | Queries: {len(queries)} | Backend: {backend}\n")
     print(f"{'Pipeline':<34} {'R@3':>7} {'R@5':>7} {'MRR':>7} {'nDCG@5':>8} {'p50 ms':>9} {'Cost':>10}")
     print("-" * 88)
     for row in summary_rows:
-        label = f"{row['code']} — {row['name']}"
+        label = f"{row['code']} · {row['name']}"
         print(
             f"{label:<34} {row['recall3']:>6.1f}% {row['recall5']:>6.1f}% "
             f"{row['mrr']:>7.3f} {row['ndcg5']:>8.3f} {row['p50_ms']:>8.2f} {row['cost']:>10}"
@@ -118,7 +118,7 @@ def run_benchmark(backend: str = "local", markdown: bool = False) -> None:
     print(f"{'Pipeline':<34}{cat_hdr}")
     print("-" * (34 + 12 * len(CATEGORIES)))
     for row in summary_rows:
-        label = f"{row['code']} — {row['name']}"
+        label = f"{row['code']} · {row['name']}"
         cells = "".join(f"{category_scores[row['code']].get(cat, 0.0):>11.0f}%" for cat, _ in CATEGORIES)
         print(f"{label:<34}{cells}")
     print()

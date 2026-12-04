@@ -61,7 +61,7 @@ def build_pipelines(
         PipelineSpec(
             code="A",
             name="Dense only",
-            description="Generation 1 — Naive semantic vector search",
+            description="Generation 1: Naive semantic vector search",
             relative_cost="Low",
             search=dense_raw.search,
         ),
@@ -75,7 +75,7 @@ def build_pipelines(
         PipelineSpec(
             code="C",
             name="Hybrid (BM25 + Dense)",
-            description="Generation 2 — Parallel sparse + dense with Reciprocal Rank Fusion",
+            description="Generation 2: Parallel sparse + dense with Reciprocal Rank Fusion",
             relative_cost="Low+",
             search=hybrid_raw,
         ),
@@ -89,14 +89,14 @@ def build_pipelines(
         PipelineSpec(
             code="E",
             name="Contextual Hybrid + Reranker",
-            description="Generation 3 — Document-contextualized chunks indexed in BM25 & dense + rerank",
+            description="Generation 3: Document-contextualized chunks indexed in BM25 & dense + rerank",
             relative_cost="Medium+",
             search=contextual_hybrid_rerank,
         ),
         PipelineSpec(
             code="F",
             name="Adaptive / Query-Aware",
-            description="Generation 4 — Query planning, decomposition, metadata filtering & routing",
+            description="Generation 4: Query planning, decomposition, metadata filtering & routing",
             relative_cost="High",
             search=adaptive.search,
         ),

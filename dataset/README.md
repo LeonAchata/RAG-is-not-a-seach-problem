@@ -1,4 +1,4 @@
-# Dataset — Technical & Biomedical Equipment Manuals Corpus
+# Dataset: Technical & Biomedical Equipment Manuals Corpus
 
 This lightweight, self-contained evaluation corpus was designed specifically for the talk **"RAG Is Not a Search Problem"** (*LLMday Montevideo Q4 2026*).
 
@@ -39,7 +39,7 @@ Each entry in `manuals_corpus.json` follows:
 {
   "id": "doc_ad620x_table",
   "doc_id": "MAN-AD620X-2025",
-  "title": "AD620-X Service Manual — Section 6.2 Maintenance Table",
+  "title": "AD620-X Service Manual: Section 6.2 Maintenance Table",
   "device": "AD620-X",
   "category": "calibration",
   "year": 2025,

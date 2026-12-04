@@ -2,7 +2,7 @@
   {
     "id": "doc_ad620x_table",
     "doc_id": "MAN-AD620X-2025",
-    "title": "AD620-X Service Manual — Section 6.2 Maintenance Table",
+    "title": "AD620-X Service Manual: Section 6.2 Maintenance Table",
     "device": "AD620-X",
     "category": "calibration",
     "year": 2025,
@@ -68,7 +68,7 @@
   {
     "id": "doc_err_ts999",
     "doc_id": "MAN-PWR-SVC",
-    "title": "Power Module Service Manual — Fault Code Index",
+    "title": "Power Module Service Manual: Fault Code Index",
     "device": "PWR-300",
     "category": "troubleshooting",
     "year": 2025,
@@ -79,7 +79,7 @@
   {
     "id": "doc_err_ts998",
     "doc_id": "MAN-PWR-SVC",
-    "title": "Power Module Service Manual — Fault Code Index",
+    "title": "Power Module Service Manual: Fault Code Index",
     "device": "PWR-300",
     "category": "troubleshooting",
     "year": 2025,
@@ -90,7 +90,7 @@
   {
     "id": "doc_err_ts990",
     "doc_id": "MAN-PWR-SVC",
-    "title": "Power Module Service Manual — Fault Code Index",
+    "title": "Power Module Service Manual: Fault Code Index",
     "device": "PWR-300",
     "category": "troubleshooting",
     "year": 2025,
@@ -178,7 +178,7 @@
   {
     "id": "doc_orphan_acme_rev",
     "doc_id": "FIN-ACME-2023Q2",
-    "title": "ACME Corp Q2 2023 Quarterly Report — Section 4",
+    "title": "ACME Corp Q2 2023 Quarterly Report: Section 4",
     "device": "ACME-CORP",
     "category": "financial",
     "year": 2023,
@@ -189,7 +189,7 @@
   {
     "id": "doc_orphan_cardiopulse",
     "doc_id": "FSA-2024-11",
-    "title": "Field Safety Advisory FSA-2024-11 — CardioPulse M8",
+    "title": "Field Safety Advisory FSA-2024-11: CardioPulse M8",
     "device": "CardioPulse-M8",
     "category": "advisory",
     "year": 2024,
@@ -211,7 +211,7 @@
   {
     "id": "doc_orphan_ventcare",
     "doc_id": "MAN-V500-CH9",
-    "title": "VentCare V500 ICU Ventilator — Chapter 9 Pneumatics",
+    "title": "VentCare V500 ICU Ventilator: Chapter 9 Pneumatics",
     "device": "VentCare-V500",
     "category": "maintenance",
     "year": 2025,
@@ -237,7 +237,7 @@
     "device": "MRI",
     "category": "maintenance",
     "year": 2025,
-    "text": "MagnaScan 3T MRI Preventive Maintenance (2025 Revision — Post-2024 Update): Liquid helium cryogen boil-off inspection increased from monthly to bi-weekly; added mandatory quarterly phantom B0 homogeneity QA scan; annual RF cage shielding test unchanged.",
+    "text": "MagnaScan 3T MRI Preventive Maintenance (2025 Revision, Post-2024 Update): Liquid helium cryogen boil-off inspection increased from monthly to bi-weekly; added mandatory quarterly phantom B0 homogeneity QA scan; annual RF cage shielding test unchanged.",
     "context_prefix": "This chunk is from the updated MagnaScan 3T MRI System Maintenance Manual (2025 Revision), highlighting post-2024 maintenance changes including bi-weekly cryogen checks and quarterly phantom QA.",
     "concepts": ["mri", "maintenance_schedule", "cryogen", "phantom_qa", "year_2025", "post_2024_change"]
   },
@@ -259,7 +259,7 @@
     "device": "CT",
     "category": "maintenance",
     "year": 2025,
-    "text": "TomoPro 128 CT Scanner Preventive Maintenance (2025 Revision — Post-2024 Update): X-ray tube warm-up calibration switched to automated daily air calibration; gantry slip-ring brush inspection tightened from 6 months to 3 months; added semi-annual Dose-Length Product (DLP) audit.",
+    "text": "TomoPro 128 CT Scanner Preventive Maintenance (2025 Revision, Post-2024 Update): X-ray tube warm-up calibration switched to automated daily air calibration; gantry slip-ring brush inspection tightened from 6 months to 3 months; added semi-annual Dose-Length Product (DLP) audit.",
     "context_prefix": "This chunk is from the updated TomoPro 128 CT Scanner Maintenance Manual (2025 Revision), detailing post-2024 changes including daily air calibration, 3-month slip-ring checks, and semi-annual DLP audits.",
     "concepts": ["ct", "maintenance_schedule", "xray_tube", "slip_ring", "dose_audit", "year_2025", "post_2024_change"]
   },
@@ -288,7 +288,7 @@
   {
     "id": "doc_err_e402",
     "doc_id": "MAN-INF-2025",
-    "title": "InfuseMax IV Pump — Alarm Code Reference",
+    "title": "InfuseMax IV Pump: Alarm Code Reference",
     "device": "InfuseMax-IV",
     "category": "troubleshooting",
     "year": 2025,
@@ -299,7 +299,7 @@
   {
     "id": "doc_err_e405",
     "doc_id": "MAN-INF-2025",
-    "title": "InfuseMax IV Pump — Alarm Code Reference",
+    "title": "InfuseMax IV Pump: Alarm Code Reference",
     "device": "InfuseMax-IV",
     "category": "troubleshooting",
     "year": 2025,
@@ -365,7 +365,7 @@
   {
     "id": "doc_ad620x_pinout",
     "doc_id": "MAN-AD620X-2025",
-    "title": "AD620-X Service Manual — Section 3.1 Pinout & Gain Resistor",
+    "title": "AD620-X Service Manual: Section 3.1 Pinout & Gain Resistor",
     "device": "AD620-X",
     "category": "specifications",
     "year": 2025,
