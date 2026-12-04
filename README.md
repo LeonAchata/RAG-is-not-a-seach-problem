@@ -16,12 +16,12 @@
 </p>
 
 <p align="center">
-  <a href="#-quick-navigation">Demo, Dataset &amp; Slides</a> &nbsp;·&nbsp;
-  <a href="#-the-opening-failure-case">The AD620-X Failure</a> &nbsp;·&nbsp;
-  <a href="#-the-evolution-of-retrieval">Evolution of Retrieval</a> &nbsp;·&nbsp;
-  <a href="#-benchmark-results-six-pipelines">Benchmark Results</a> &nbsp;·&nbsp;
-  <a href="#-30-second-quickstart">Run Locally</a> &nbsp;·&nbsp;
-  <a href="#-references">References</a>
+  <a href="#quick-navigation">Demo, Dataset &amp; Slides</a> &nbsp;·&nbsp;
+  <a href="#the-opening-failure-case">The AD620-X Failure</a> &nbsp;·&nbsp;
+  <a href="#the-evolution-of-retrieval">Evolution of Retrieval</a> &nbsp;·&nbsp;
+  <a href="#benchmark-results-six-pipelines">Benchmark Results</a> &nbsp;·&nbsp;
+  <a href="#30-second-quickstart">Run Locally</a> &nbsp;·&nbsp;
+  <a href="#references--further-reading">References</a>
 </p>
 
 ---
@@ -34,7 +34,7 @@
 
 ---
 
-## 📦 Quick Navigation
+## Quick Navigation
 
 Everything promised on the final slide — **demo code, dataset, and slides** — lives right here:
 
@@ -48,7 +48,7 @@ Everything promised on the final slide — **demo code, dataset, and slides** �
 
 ---
 
-## 🔍 The Opening Failure Case
+## The Opening Failure Case
 
 Ask a standard vector-RAG system over technical equipment manuals a concrete question:
 
@@ -63,10 +63,10 @@ Before blaming the model, swapping to a bigger LLM, or rewriting the system prom
 
 | Rank | Retrieved Chunk (Dense Only) | Semantically About Calibration? | Contains the Answer for `AD620-X`? |
 | :---: | :--- | :---: | :---: |
-| `#1` | *AD620 Series Field Calibration Kit Instructions* | ✅ Yes | ❌ No |
-| `#2` | *AD620 Series Product Overview (standard AD620: 12 months)* | ✅ Yes | ❌ Wrong model |
-| `#3` | *AD622 Calibration Procedure & Schedule (18 months)* | ✅ Yes | ❌ Wrong model |
-| `#4` | *Clinical Engineering Calibration Best Practices (typically 12 months)* | ✅ Yes | ❌ Generic prose |
+| `#1` | *AD620 Series Field Calibration Kit Instructions* | Yes | No |
+| `#2` | *AD620 Series Product Overview (standard AD620: 12 months)* | Yes | No — wrong model |
+| `#3` | *AD622 Calibration Procedure & Schedule (18 months)* | Yes | No — wrong model |
+| `#4` | *Clinical Engineering Calibration Best Practices (typically 12 months)* | Yes | No — generic prose |
 
 **The LLM didn't hallucinate — it reasoned faithfully over the wrong evidence.**
 
@@ -79,7 +79,7 @@ Similarity  ≠  Relevance  ≠  Usefulness for Generation
 
 ---
 
-## 🧭 The Evolution of Retrieval
+## The Evolution of Retrieval
 
 <p align="center">
   <img src="./assets/retrieval-evolution.svg" alt="The 7-Stage Evolution of Modern RAG Retrieval" width="100%" />
@@ -98,7 +98,7 @@ $$\text{RRF}(d) = \sum_{i \in \{\text{BM25},\,\text{Dense}\}} \frac{1}{k + \text
 
 ---
 
-## 🏗️ A Design Space — Not "The One True Architecture"
+## A Design Space — Not "The One True Architecture"
 
 The diagram below puts every technique from the talk in one view. **Solid nodes** represent the baseline; **dashed nodes** are optional hypotheses you only add when your evaluation proves they fix an actual failure mode.
 
@@ -142,7 +142,7 @@ flowchart TD
 
 ---
 
-## 📊 Benchmark Results: Six Pipelines
+## Benchmark Results: Six Pipelines
 
 Measured directly on [`dataset/manuals_corpus.json`](./dataset/manuals_corpus.json) (40 chunks) and [`dataset/eval_queries.json`](./dataset/eval_queries.json) (15 queries across 5 failure classes) via `python benchmark.py --markdown` (`backend=local`, zero external APIs):
 
@@ -175,7 +175,7 @@ Watch **exactly which failure mode** each architectural step resolves:
 
 ---
 
-## ⚡ 30-Second Quickstart
+## 30-Second Quickstart
 
 No GPU, no API keys, and **zero mandatory dependencies** required to run the live demo and benchmark!
 
@@ -250,7 +250,7 @@ One multi-part temporal question becomes 4 targeted retrieval tasks with metadat
 
 ---
 
-## 🧠 Six Questions to Ask Before Blaming the LLM
+## Six Questions to Ask Before Blaming the LLM
 
 Next time your RAG system gives a bad answer, walk through this checklist before swapping models:
 
@@ -263,7 +263,7 @@ Next time your RAG system gives a bad answer, walk through this checklist before
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 RAG-is-not-a-seach-problem/
@@ -295,7 +295,7 @@ RAG-is-not-a-seach-problem/
 
 ---
 
-## 📚 References & Further Reading
+## References & Further Reading
 
 - **Anthropic Engineering (2024)** — [Introducing Contextual Retrieval](https://www.anthropic.com/engineering/contextual-retrieval) *(contextual embeddings + contextual BM25 + reranking)*
 - **OpenAI Documentation** — [File Search & Production Hybrid Retrieval](https://help.openai.com/en/articles/10029836)
@@ -306,7 +306,7 @@ RAG-is-not-a-seach-problem/
 
 ---
 
-## 👤 Speaker & Connect
+## Speaker & Connect
 
 <table>
   <tr>
