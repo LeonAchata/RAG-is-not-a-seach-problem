@@ -182,8 +182,8 @@ No GPU, no API keys, and **zero mandatory dependencies** required to run the liv
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/LeonAchata/RAG-is-not-a-seach-problem.git
-cd RAG-is-not-a-seach-problem
+git clone https://github.com/LeonAchata/RAG-is-not-a-search-problem.git
+cd RAG-is-not-a-search-problem
 ```
 
 ### 2. Run the 4-Act Live Demo
@@ -266,7 +266,7 @@ Next time your RAG system gives a bad answer, walk through this checklist before
 ## Repository Structure
 
 ```text
-RAG-is-not-a-seach-problem/
+RAG-is-not-a-search-problem/
 ├── assets/
 │   ├── hero-banner.svg                    # Custom dark-mode SVG hero banner
 │   ├── retrieval-evolution.svg            # 7-stage retrieval evolution diagram
@@ -311,7 +311,7 @@ RAG-is-not-a-seach-problem/
 <table>
   <tr>
     <td width="136" align="center">
-      <a href="https://github.com/LeonAchata/RAG-is-not-a-seach-problem">
+      <a href="https://github.com/LeonAchata/RAG-is-not-a-search-problem">
         <img src="./assets/repo-qr.png" alt="QR Code to Repository" width="116" />
       </a>
     </td>
